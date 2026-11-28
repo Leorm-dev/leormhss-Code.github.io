@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://leorm-dev.github.io/leormhss-code.github.io/sitemap.xml
